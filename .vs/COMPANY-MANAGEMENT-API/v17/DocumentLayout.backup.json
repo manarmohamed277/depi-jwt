@@ -1,0 +1,340 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\C#project\\COMPANY-MANAGEMENT-API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\C#project\\COMPANY-MANAGEMENT-API\\COMPANY-MANAGEMENT-API\\Migrations\\20261130191749_jwt2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:COMPANY-MANAGEMENT-API\\Migrations\\20261130191749_jwt2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71570946-BC0D-499F-B053-48E9E8368C3C}|COMPANY-MANAGEMENT-API\\COMPANY-MANAGEMENT-API.csproj|d:\\c#project\\company-management-api\\company-management-api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71570946-BC0D-499F-B053-48E9E8368C3C}|COMPANY-MANAGEMENT-API\\COMPANY-MANAGEMENT-API.csproj|solutionrelative:company-management-api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71570946-BC0D-499F-B053-48E9E8368C3C}|COMPANY-MANAGEMENT-API\\COMPANY-MANAGEMENT-API.csproj|d:\\c#project\\company-management-api\\company-management-api\\model\\iuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71570946-BC0D-499F-B053-48E9E8368C3C}|COMPANY-MANAGEMENT-API\\COMPANY-MANAGEMENT-API.csproj|solutionrelative:company-management-api\\model\\iuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71570946-BC0D-499F-B053-48E9E8368C3C}|COMPANY-MANAGEMENT-API\\COMPANY-MANAGEMENT-API.csproj|d:\\c#project\\company-management-api\\company-management-api\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71570946-BC0D-499F-B053-48E9E8368C3C}|COMPANY-MANAGEMENT-API\\COMPANY-MANAGEMENT-API.csproj|solutionrelative:company-management-api\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\C#project\\COMPANY-MANAGEMENT-API\\COMPANY-MANAGEMENT-API\\Migrations\\20261130191246_jwt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:COMPANY-MANAGEMENT-API\\Migrations\\20261130191246_jwt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71570946-BC0D-499F-B053-48E9E8368C3C}|COMPANY-MANAGEMENT-API\\COMPANY-MANAGEMENT-API.csproj|d:\\c#project\\company-management-api\\company-management-api\\dto\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71570946-BC0D-499F-B053-48E9E8368C3C}|COMPANY-MANAGEMENT-API\\COMPANY-MANAGEMENT-API.csproj|solutionrelative:company-management-api\\dto\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71570946-BC0D-499F-B053-48E9E8368C3C}|COMPANY-MANAGEMENT-API\\COMPANY-MANAGEMENT-API.csproj|d:\\c#project\\company-management-api\\company-management-api\\controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71570946-BC0D-499F-B053-48E9E8368C3C}|COMPANY-MANAGEMENT-API\\COMPANY-MANAGEMENT-API.csproj|solutionrelative:company-management-api\\controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71570946-BC0D-499F-B053-48E9E8368C3C}|COMPANY-MANAGEMENT-API\\COMPANY-MANAGEMENT-API.csproj|d:\\c#project\\company-management-api\\company-management-api\\controllers\\departmentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71570946-BC0D-499F-B053-48E9E8368C3C}|COMPANY-MANAGEMENT-API\\COMPANY-MANAGEMENT-API.csproj|solutionrelative:company-management-api\\controllers\\departmentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71570946-BC0D-499F-B053-48E9E8368C3C}|COMPANY-MANAGEMENT-API\\COMPANY-MANAGEMENT-API.csproj|d:\\c#project\\company-management-api\\company-management-api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{71570946-BC0D-499F-B053-48E9E8368C3C}|COMPANY-MANAGEMENT-API\\COMPANY-MANAGEMENT-API.csproj|solutionrelative:company-management-api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\C#project\\COMPANY-MANAGEMENT-API\\COMPANY-MANAGEMENT-API\\Migrations\\20261117013155_first.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:COMPANY-MANAGEMENT-API\\Migrations\\20261117013155_first.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71570946-BC0D-499F-B053-48E9E8368C3C}|COMPANY-MANAGEMENT-API\\COMPANY-MANAGEMENT-API.csproj|d:\\c#project\\company-management-api\\company-management-api\\data\\companydbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71570946-BC0D-499F-B053-48E9E8368C3C}|COMPANY-MANAGEMENT-API\\COMPANY-MANAGEMENT-API.csproj|solutionrelative:company-management-api\\data\\companydbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71570946-BC0D-499F-B053-48E9E8368C3C}|COMPANY-MANAGEMENT-API\\COMPANY-MANAGEMENT-API.csproj|d:\\c#project\\company-management-api\\company-management-api\\dto\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71570946-BC0D-499F-B053-48E9E8368C3C}|COMPANY-MANAGEMENT-API\\COMPANY-MANAGEMENT-API.csproj|solutionrelative:company-management-api\\dto\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71570946-BC0D-499F-B053-48E9E8368C3C}|COMPANY-MANAGEMENT-API\\COMPANY-MANAGEMENT-API.csproj|d:\\c#project\\company-management-api\\company-management-api\\migrations\\20261126215010_identity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71570946-BC0D-499F-B053-48E9E8368C3C}|COMPANY-MANAGEMENT-API\\COMPANY-MANAGEMENT-API.csproj|solutionrelative:company-management-api\\migrations\\20261126215010_identity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71570946-BC0D-499F-B053-48E9E8368C3C}|COMPANY-MANAGEMENT-API\\COMPANY-MANAGEMENT-API.csproj|d:\\c#project\\company-management-api\\company-management-api\\dto\\createemployeedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71570946-BC0D-499F-B053-48E9E8368C3C}|COMPANY-MANAGEMENT-API\\COMPANY-MANAGEMENT-API.csproj|solutionrelative:company-management-api\\dto\\createemployeedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71570946-BC0D-499F-B053-48E9E8368C3C}|COMPANY-MANAGEMENT-API\\COMPANY-MANAGEMENT-API.csproj|d:\\c#project\\company-management-api\\company-management-api\\model\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71570946-BC0D-499F-B053-48E9E8368C3C}|COMPANY-MANAGEMENT-API\\COMPANY-MANAGEMENT-API.csproj|solutionrelative:company-management-api\\model\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71570946-BC0D-499F-B053-48E9E8368C3C}|COMPANY-MANAGEMENT-API\\COMPANY-MANAGEMENT-API.csproj|d:\\c#project\\company-management-api\\company-management-api\\model\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71570946-BC0D-499F-B053-48E9E8368C3C}|COMPANY-MANAGEMENT-API\\COMPANY-MANAGEMENT-API.csproj|solutionrelative:company-management-api\\model\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71570946-BC0D-499F-B053-48E9E8368C3C}|COMPANY-MANAGEMENT-API\\COMPANY-MANAGEMENT-API.csproj|d:\\c#project\\company-management-api\\company-management-api\\dto\\departmentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71570946-BC0D-499F-B053-48E9E8368C3C}|COMPANY-MANAGEMENT-API\\COMPANY-MANAGEMENT-API.csproj|solutionrelative:company-management-api\\dto\\departmentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71570946-BC0D-499F-B053-48E9E8368C3C}|COMPANY-MANAGEMENT-API\\COMPANY-MANAGEMENT-API.csproj|d:\\c#project\\company-management-api\\company-management-api\\migrations\\20261117080828_first.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71570946-BC0D-499F-B053-48E9E8368C3C}|COMPANY-MANAGEMENT-API\\COMPANY-MANAGEMENT-API.csproj|solutionrelative:company-management-api\\migrations\\20261117080828_first.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "20261130191749_jwt2.cs",
+              "DocumentMoniker": "D:\\C#project\\COMPANY-MANAGEMENT-API\\COMPANY-MANAGEMENT-API\\Migrations\\20261130191749_jwt2.cs",
+              "RelativeDocumentMoniker": "COMPANY-MANAGEMENT-API\\Migrations\\20261130191749_jwt2.cs",
+              "ToolTip": "D:\\C#project\\COMPANY-MANAGEMENT-API\\COMPANY-MANAGEMENT-API\\Migrations\\20261130191749_jwt2.cs",
+              "RelativeToolTip": "COMPANY-MANAGEMENT-API\\Migrations\\20261130191749_jwt2.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T19:17:49.561Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{fbcae063-e2c0-4ab1-a516-996ea3dafb72}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "20261130191246_jwt.cs",
+              "DocumentMoniker": "D:\\C#project\\COMPANY-MANAGEMENT-API\\COMPANY-MANAGEMENT-API\\Migrations\\20261130191246_jwt.cs",
+              "RelativeDocumentMoniker": "COMPANY-MANAGEMENT-API\\Migrations\\20261130191246_jwt.cs",
+              "ToolTip": "D:\\C#project\\COMPANY-MANAGEMENT-API\\COMPANY-MANAGEMENT-API\\Migrations\\20261130191246_jwt.cs",
+              "RelativeToolTip": "COMPANY-MANAGEMENT-API\\Migrations\\20261130191246_jwt.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T19:12:46.9Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Iuser.cs",
+              "DocumentMoniker": "D:\\C#project\\COMPANY-MANAGEMENT-API\\COMPANY-MANAGEMENT-API\\Model\\Iuser.cs",
+              "RelativeDocumentMoniker": "COMPANY-MANAGEMENT-API\\Model\\Iuser.cs",
+              "ToolTip": "D:\\C#project\\COMPANY-MANAGEMENT-API\\COMPANY-MANAGEMENT-API\\Model\\Iuser.cs",
+              "RelativeToolTip": "COMPANY-MANAGEMENT-API\\Model\\Iuser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T12:23:49.885Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "D:\\C#project\\COMPANY-MANAGEMENT-API\\COMPANY-MANAGEMENT-API\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "COMPANY-MANAGEMENT-API\\Controllers\\AccountController.cs",
+              "ToolTip": "D:\\C#project\\COMPANY-MANAGEMENT-API\\COMPANY-MANAGEMENT-API\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "COMPANY-MANAGEMENT-API\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAYwB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T22:02:16.773Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\C#project\\COMPANY-MANAGEMENT-API\\COMPANY-MANAGEMENT-API\\Program.cs",
+              "RelativeDocumentMoniker": "COMPANY-MANAGEMENT-API\\Program.cs",
+              "ToolTip": "D:\\C#project\\COMPANY-MANAGEMENT-API\\COMPANY-MANAGEMENT-API\\Program.cs",
+              "RelativeToolTip": "COMPANY-MANAGEMENT-API\\Program.cs",
+              "ViewState": "AgIAAJkAAAAAAAAAAAAswKEAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-16T23:13:46.215Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DepartmentsController.cs",
+              "DocumentMoniker": "D:\\C#project\\COMPANY-MANAGEMENT-API\\COMPANY-MANAGEMENT-API\\Controllers\\DepartmentsController.cs",
+              "RelativeDocumentMoniker": "COMPANY-MANAGEMENT-API\\Controllers\\DepartmentsController.cs",
+              "ToolTip": "D:\\C#project\\COMPANY-MANAGEMENT-API\\COMPANY-MANAGEMENT-API\\Controllers\\DepartmentsController.cs",
+              "RelativeToolTip": "COMPANY-MANAGEMENT-API\\Controllers\\DepartmentsController.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAkwFoAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T02:25:18.45Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "EmployeesController.cs",
+              "DocumentMoniker": "D:\\C#project\\COMPANY-MANAGEMENT-API\\COMPANY-MANAGEMENT-API\\Controllers\\EmployeesController.cs",
+              "RelativeDocumentMoniker": "COMPANY-MANAGEMENT-API\\Controllers\\EmployeesController.cs",
+              "ToolTip": "D:\\C#project\\COMPANY-MANAGEMENT-API\\COMPANY-MANAGEMENT-API\\Controllers\\EmployeesController.cs",
+              "RelativeToolTip": "COMPANY-MANAGEMENT-API\\Controllers\\EmployeesController.cs",
+              "ViewState": "AgIAALYAAAAAAAAAAAAUwHoAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T04:16:26.066Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RegisterDTO.cs",
+              "DocumentMoniker": "D:\\C#project\\COMPANY-MANAGEMENT-API\\COMPANY-MANAGEMENT-API\\DTO\\RegisterDTO.cs",
+              "RelativeDocumentMoniker": "COMPANY-MANAGEMENT-API\\DTO\\RegisterDTO.cs",
+              "ToolTip": "D:\\C#project\\COMPANY-MANAGEMENT-API\\COMPANY-MANAGEMENT-API\\DTO\\RegisterDTO.cs",
+              "RelativeToolTip": "COMPANY-MANAGEMENT-API\\DTO\\RegisterDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T22:08:58.336Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\C#project\\COMPANY-MANAGEMENT-API\\COMPANY-MANAGEMENT-API\\appsettings.json",
+              "RelativeDocumentMoniker": "COMPANY-MANAGEMENT-API\\appsettings.json",
+              "ToolTip": "D:\\C#project\\COMPANY-MANAGEMENT-API\\COMPANY-MANAGEMENT-API\\appsettings.json",
+              "RelativeToolTip": "COMPANY-MANAGEMENT-API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-11-17T00:47:34.512Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Companydbcontext.cs",
+              "DocumentMoniker": "D:\\C#project\\COMPANY-MANAGEMENT-API\\COMPANY-MANAGEMENT-API\\Data\\Companydbcontext.cs",
+              "RelativeDocumentMoniker": "COMPANY-MANAGEMENT-API\\Data\\Companydbcontext.cs",
+              "ToolTip": "D:\\C#project\\COMPANY-MANAGEMENT-API\\COMPANY-MANAGEMENT-API\\Data\\Companydbcontext.cs",
+              "RelativeToolTip": "COMPANY-MANAGEMENT-API\\Data\\Companydbcontext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T00:05:50.657Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "LoginDTO.cs",
+              "DocumentMoniker": "D:\\C#project\\COMPANY-MANAGEMENT-API\\COMPANY-MANAGEMENT-API\\DTO\\LoginDTO.cs",
+              "RelativeDocumentMoniker": "COMPANY-MANAGEMENT-API\\DTO\\LoginDTO.cs",
+              "ToolTip": "D:\\C#project\\COMPANY-MANAGEMENT-API\\COMPANY-MANAGEMENT-API\\DTO\\LoginDTO.cs",
+              "RelativeToolTip": "COMPANY-MANAGEMENT-API\\DTO\\LoginDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T22:15:51.717Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "20261126215010_identity.cs",
+              "DocumentMoniker": "D:\\C#project\\COMPANY-MANAGEMENT-API\\COMPANY-MANAGEMENT-API\\Migrations\\20261126215010_identity.cs",
+              "RelativeDocumentMoniker": "COMPANY-MANAGEMENT-API\\Migrations\\20261126215010_identity.cs",
+              "ToolTip": "D:\\C#project\\COMPANY-MANAGEMENT-API\\COMPANY-MANAGEMENT-API\\Migrations\\20261126215010_identity.cs",
+              "RelativeToolTip": "COMPANY-MANAGEMENT-API\\Migrations\\20261126215010_identity.cs",
+              "ViewState": "AgIAAIgAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T21:50:10.757Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CreateEmployeeDto.cs",
+              "DocumentMoniker": "D:\\C#project\\COMPANY-MANAGEMENT-API\\COMPANY-MANAGEMENT-API\\DTO\\CreateEmployeeDto.cs",
+              "RelativeDocumentMoniker": "COMPANY-MANAGEMENT-API\\DTO\\CreateEmployeeDto.cs",
+              "ToolTip": "D:\\C#project\\COMPANY-MANAGEMENT-API\\COMPANY-MANAGEMENT-API\\DTO\\CreateEmployeeDto.cs",
+              "RelativeToolTip": "COMPANY-MANAGEMENT-API\\DTO\\CreateEmployeeDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-19T23:12:44.951Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Department.cs",
+              "DocumentMoniker": "D:\\C#project\\COMPANY-MANAGEMENT-API\\COMPANY-MANAGEMENT-API\\Model\\Department.cs",
+              "RelativeDocumentMoniker": "COMPANY-MANAGEMENT-API\\Model\\Department.cs",
+              "ToolTip": "D:\\C#project\\COMPANY-MANAGEMENT-API\\COMPANY-MANAGEMENT-API\\Model\\Department.cs",
+              "RelativeToolTip": "COMPANY-MANAGEMENT-API\\Model\\Department.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T01:14:28.852Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "D:\\C#project\\COMPANY-MANAGEMENT-API\\COMPANY-MANAGEMENT-API\\Model\\Employee.cs",
+              "RelativeDocumentMoniker": "COMPANY-MANAGEMENT-API\\Model\\Employee.cs",
+              "ToolTip": "D:\\C#project\\COMPANY-MANAGEMENT-API\\COMPANY-MANAGEMENT-API\\Model\\Employee.cs",
+              "RelativeToolTip": "COMPANY-MANAGEMENT-API\\Model\\Employee.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwBYAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T01:16:59.61Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "departmentDTO.cs",
+              "DocumentMoniker": "D:\\C#project\\COMPANY-MANAGEMENT-API\\COMPANY-MANAGEMENT-API\\DTO\\departmentDTO.cs",
+              "RelativeDocumentMoniker": "COMPANY-MANAGEMENT-API\\DTO\\departmentDTO.cs",
+              "ToolTip": "D:\\C#project\\COMPANY-MANAGEMENT-API\\COMPANY-MANAGEMENT-API\\DTO\\departmentDTO.cs",
+              "RelativeToolTip": "COMPANY-MANAGEMENT-API\\DTO\\departmentDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-19T23:21:51.236Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "20261117080828_first.cs",
+              "DocumentMoniker": "D:\\C#project\\COMPANY-MANAGEMENT-API\\COMPANY-MANAGEMENT-API\\Migrations\\20261117080828_first.cs",
+              "RelativeDocumentMoniker": "COMPANY-MANAGEMENT-API\\Migrations\\20261117080828_first.cs",
+              "ToolTip": "D:\\C#project\\COMPANY-MANAGEMENT-API\\COMPANY-MANAGEMENT-API\\Migrations\\20261117080828_first.cs",
+              "RelativeToolTip": "COMPANY-MANAGEMENT-API\\Migrations\\20261117080828_first.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAQwDIAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T08:08:28.633Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "20261117013155_first.cs",
+              "DocumentMoniker": "D:\\C#project\\COMPANY-MANAGEMENT-API\\COMPANY-MANAGEMENT-API\\Migrations\\20261117013155_first.cs",
+              "RelativeDocumentMoniker": "COMPANY-MANAGEMENT-API\\Migrations\\20261117013155_first.cs",
+              "ToolTip": "D:\\C#project\\COMPANY-MANAGEMENT-API\\COMPANY-MANAGEMENT-API\\Migrations\\20261117013155_first.cs",
+              "RelativeToolTip": "COMPANY-MANAGEMENT-API\\Migrations\\20261117013155_first.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T01:31:55.428Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
